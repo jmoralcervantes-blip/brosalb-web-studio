@@ -6,9 +6,9 @@ import after from '@/assets/renovation-after.jpg';
 const HOME = import.meta.env.BASE_URL;
 
 // Para cambiar un proyecto, edita esta lista. provisional: true muestra la etiqueta "Imagen provisional".
-const projects = [
+const projects: { name: string; type: string; text: string; url: string; image: string; fallback?: string; provisional: boolean }[] = [
   { name: 'ChronoWall', type: 'Tienda online', text: 'Tienda online de relojes de pared de diseño con acabados premium.', url: 'https://chronowall.es', image: 'https://chronowall.es/cdn/shop/files/reloj_salon_difuminado.png?v=1781259748&width=1200', provisional: false },
-  { name: 'Plenaria', type: 'Plataforma web', text: 'Plataforma para gestionar congresos: inscripciones, programa, acreditación con QR, facturación y diplomas.', url: 'https://plenaria.es', image: 'https://plenaria.es/og.png', provisional: false },
+  { name: 'Plenaria', type: 'Plataforma web', text: 'Plataforma para gestionar congresos: inscripciones, programa, acreditación con QR, facturación y diplomas.', url: 'https://plenaria.es', image: `${HOME}proyecto-plenaria.jpg`, fallback: 'https://plenaria.es/og.png', provisional: false },
   { name: 'Apartamentos Turísticos Albacete', type: 'Alquiler', text: 'Apartamentos turísticos en el centro de Albacete con reserva directa.', url: 'https://apartamentosturisticosalbacete.com', image: 'https://images.squarespace-cdn.com/content/v1/676d8cb3b5df674bf5981fc1/b096bbae-a7f9-4c02-bd17-8b6cc9e874f5/IMG_1174.jpeg?format=1000w', provisional: false },
   { name: 'Altaya Homes', type: 'Redes sociales', text: 'Contenido y gestión de redes para una empresa de reformas integrales.', url: 'https://www.altayahomes.com', image: after, provisional: true },
   { name: 'Clínica del Pie Elena Carrascosa', type: 'Web corporativa', text: 'Web para una clínica de podología en Albacete.', url: '', image: building, provisional: true },
@@ -56,7 +56,7 @@ export function Proyectos() {
             <>
               <div className="project-media">
                 <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', fontSize: 32, fontWeight: 500, letterSpacing: '-0.04em', color: 'var(--brown-dark)' }}>{p.name}</span>
-                <img src={p.image} alt={p.provisional ? `${p.name} (imagen provisional)` : p.name} width={1024} height={1024} loading="lazy" style={{ position: 'relative' }} onError={e => { e.currentTarget.style.display = 'none'; }} />
+                <img src={p.image} alt={p.provisional ? `${p.name} (imagen provisional)` : p.name} width={1024} height={1024} loading="lazy" style={{ position: 'relative' }} onError={e => { const img = e.currentTarget; if (p.fallback && img.src !== p.fallback) img.src = p.fallback; else img.style.display = 'none'; }} />
                 <span className="glass">{p.type}</span>
                 {p.provisional && <span className="glass glass-bottom">Imagen provisional</span>}
               </div>
