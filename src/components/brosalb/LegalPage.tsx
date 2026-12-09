@@ -19,7 +19,8 @@ function Privacy() {
     <ul>
       <li><strong>GitHub</strong> (GitHub Pages), que aloja esta web y recibe la dirección IP de tu navegador al visitarla.</li>
       <li><strong>Web3Forms</strong>, que recibe tu consulta, nos la reenvía por correo y guarda una copia.</li>
-      <li><strong>Google</strong>, que gestiona nuestro correo y desde donde se carga la tipografía (Google Fonts), que recibe la dirección IP de tu navegador.</li>
+      <li><strong>Hostinger</strong>, que gestiona nuestro correo (info@brosalb.es) y el dominio de esta web.</li>
+      <li><strong>Google</strong> (Google Fonts), desde donde se carga la tipografía, que recibe la dirección IP de tu navegador.</li>
       <li>Las imágenes de la sección de proyectos se cargan desde las webs de esos proyectos, que también reciben la dirección IP de tu navegador.</li>
       <li>Si alguno de estos proveedores trata datos fuera de la Unión Europea, la transferencia se ampara en las garantías que ofrece el proveedor.</li>
     </ul>
