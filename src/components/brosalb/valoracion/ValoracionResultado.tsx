@@ -43,6 +43,7 @@ export function ValoracionResultado({ vivienda: v, estimacion: e, onEditar }: Pr
       Estado: ESTADOS[v.estado],
       Planta: v.tipo === 'piso' ? `${v.planta}${v.ascensor ? ' con ascensor' : ' sin ascensor'}` : '—',
       Extras: extras,
+      'Acepta contacto de colaboradores': f.get('colaboradores') ? 'Sí' : 'No',
       'Rango mostrado': `${euros(e.min)} – ${euros(e.max)} (${euros(e.eurM2)}/m² de ${e.fuente === 'municipio' ? e.zona : `la provincia de ${e.provincia}`})`,
     }).catch(() => false);
     if (ok) setEstado('ok');
@@ -92,7 +93,11 @@ export function ValoracionResultado({ vivienda: v, estimacion: e, onEditar }: Pr
               <label><span className="field-label">Email</span><input name="email" type="email" autoComplete="email" maxLength={255} /></label>
             </div>
             <div className="honeypot" aria-hidden="true"><label>Deja este campo vacío<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
-            <p className="privacy-note">Usamos tus datos solo para responderte sobre esta vivienda. Consulta la <Link to="/politica-de-privacidad">Política de privacidad</Link>.</p>
+            <label style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 10, fontSize: 14, lineHeight: '20px', color: 'var(--body)' }}>
+              <input type="checkbox" name="colaboradores" style={{ width: 18, minHeight: 18, height: 18, marginTop: 1, padding: 0, flexShrink: 0, boxShadow: 'none', accentColor: 'var(--blue)' }} />
+              <span>Si no podemos atenderte directamente, acepto que BROSALB pase mis datos y los de la vivienda a una inmobiliaria o empresa de reformas colaboradora de mi zona para que me contacte. Es opcional.</span>
+            </label>
+            <p className="privacy-note">Usamos tus datos para responderte sobre esta vivienda y, solo si marcas la casilla anterior, para pasarlos a un colaborador. Puedes retirar ese permiso cuando quieras. Consulta la <Link to="/politica-de-privacidad">Política de privacidad</Link>.</p>
             {error && <p role="alert" className="form-error">{error}</p>}
             <button type="submit" className="btn btn-primary send-button" disabled={estado === 'enviando'}>{estado === 'enviando' ? 'Enviando…' : 'Quiero una valoración precisa'}</button>
           </form>
