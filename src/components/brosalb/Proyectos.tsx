@@ -24,7 +24,7 @@ const projects: Project[] = [
   { name: 'Escuela de Idiomas Global Talk', type: 'Web corporativa', text: 'Web corporativa para una escuela de idiomas para empresas en Córdoba (Argentina).', image: `${HOME}proyecto-escuela.jpg`, full: `${HOME}proyecto-escuela-grande.jpg` },
   { name: 'Altaya Homes', type: 'Redes sociales', text: 'Contenido y gestión del Instagram de una inmobiliaria: reels de viviendas, obras y novedades del sector.', url: 'https://www.altayahomes.com', image: `${HOME}proyecto-altaya.jpg`, full: `${HOME}proyecto-altaya-grande.jpg`, fallback: after },
   { name: 'Apartamentos Turísticos Albacete', type: 'Alquiler', text: 'Nuestros apartamentos turísticos en el centro de Albacete, con web propia y reserva directa.', url: 'https://apartamentosturisticosalbacete.com', image: 'https://images.squarespace-cdn.com/content/v1/676d8cb3b5df674bf5981fc1/b096bbae-a7f9-4c02-bd17-8b6cc9e874f5/IMG_1174.jpeg?format=1000w' },
-  { name: 'Globol', type: 'Trayectoria del fundador', text: 'Jorge, fundador de Brosalb, lanzó en España este marketplace de actividades turísticas. Proyecto anterior, ya no activo.', image: `${HOME}proyecto-globol.jpg`, full: `${HOME}proyecto-globol-grande.jpg` },
+  { name: 'Globol', type: 'Marketplace de viajes', text: 'Jorge, fundador de Brosalb, lanzó en España este marketplace de actividades turísticas. Proyecto anterior, ya no activo.', image: `${HOME}proyecto-globol.jpg`, full: `${HOME}proyecto-globol-grande.jpg` },
 ];
 
 // Todas las tarjetas comparten el mismo marco: fondo cálido y la captura como una "pantalla".
