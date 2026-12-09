@@ -4,7 +4,7 @@ import { Link } from '@tanstack/react-router';
 import { contactSchema, contactEmailSubject, isSpamContact, services } from '@/lib/contact-schema';
 import { prefillContact } from '@/lib/prefill-contact';
 // Datos de contacto: cámbialos aquí.
-const CONTACT = { phoneDisplay: '637 94 61 34', phoneTel: '+34637946134', whatsapp: '34637946134', email: 'brosalgroup@gmail.com', city: 'Madrid' };
+const CONTACT = { phoneDisplay: '637 94 61 34', phoneTel: '+34637946134', whatsapp: '34637946134', email: 'info@brosalb.es', city: 'Madrid' };
 // Clave pública de Web3Forms (la misma que plenaria.es). Es segura en el navegador: solo sirve para enviar al email asociado.
 const WEB3FORMS_ACCESS_KEY = 'bd91d6ef-0b84-48be-aeee-0c988262a58d';
 // Etiqueta visible distinta del valor interno.

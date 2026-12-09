@@ -1,7 +1,7 @@
 import { Header } from './Header';
 import { Footer } from './Footer';
 
-const EMAIL = 'brosalgroup@gmail.com';
+const EMAIL = 'info@brosalb.es';
 const UPDATED = '9 de diciembre de 2026';
 
 function Privacy() {
