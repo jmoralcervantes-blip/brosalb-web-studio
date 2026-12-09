@@ -1,5 +1,5 @@
 import { z } from 'zod';
-export const services = ['Alquiler', 'Compraventa', 'Reforma', 'Redes sociales y publicidad', 'Web o aplicación', 'IA y automatización', 'Otro'] as const;
+export const services = ['IA y automatización', 'Redes sociales y publicidad', 'Web o aplicación', 'Otro'] as const;
 export const contactSchema = z.object({
  nombre: z.string().trim().min(1, 'Escribe tu nombre.').max(100),
  email: z.string().trim().email('Introduce un email válido.').max(255),

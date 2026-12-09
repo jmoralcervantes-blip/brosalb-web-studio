@@ -1,21 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Header } from '@/components/brosalb/Header';
 import { Hero } from '@/components/brosalb/Hero';
-import { Inmobiliaria } from '@/components/brosalb/Inmobiliaria';
-import { Vender } from '@/components/brosalb/Vender';
 import { Digital } from '@/components/brosalb/Digital';
 import { Proyectos } from '@/components/brosalb/Proyectos';
 import { Contacto } from '@/components/brosalb/Contacto';
 import { Footer } from '@/components/brosalb/Footer';
-import { Valoracion } from '@/components/brosalb/valoracion/Valoracion';
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Brosalb | Inmobiliaria, reformas y servicios digitales" },
-      { name: "description", content: "Te compramos tu vivienda, la reformamos o la alquilamos por ti. Y además: inteligencia artificial, redes sociales y webs para tu negocio." },
-      { property: "og:title", content: "Brosalb | Inmobiliaria, reformas y servicios digitales" },
-      { property: "og:description", content: "Tu casa. Tus opciones. Valoración gratuita, compra, reforma y alquiler de viviendas." },
+      { title: "Brosalb | Inteligencia artificial, redes sociales y webs" },
+      { name: "description", content: "Agentes de IA que atienden a tus clientes, automatizaciones, contenido y campañas para redes sociales, y webs y tiendas online para tu negocio." },
+      { property: "og:title", content: "Brosalb | Inteligencia artificial, redes sociales y webs" },
+      { property: "og:description", content: "IA, redes y webs para tu negocio. Agentes de atención, automatizaciones, contenido para redes y webs que venden." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -25,6 +22,6 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <><Header /><main><Hero /><Digital /><Proyectos /><Vender /><Inmobiliaria /><Contacto /></main><Footer /><Valoracion /></>
+    <><Header /><main><Hero /><Digital /><Proyectos /><Contacto /></main><Footer /></>
   );
 }

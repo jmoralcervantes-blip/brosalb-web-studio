@@ -5,16 +5,13 @@ import { Outlet, RouterProvider, createRootRoute, createRoute, createRouter } fr
 import '@/styles.css';
 import { Header } from '@/components/brosalb/Header';
 import { Hero } from '@/components/brosalb/Hero';
-import { Inmobiliaria } from '@/components/brosalb/Inmobiliaria';
-import { Vender } from '@/components/brosalb/Vender';
 import { Digital } from '@/components/brosalb/Digital';
 import { Proyectos } from '@/components/brosalb/Proyectos';
 import { Contacto } from '@/components/brosalb/Contacto';
 import { Footer } from '@/components/brosalb/Footer';
-import { Valoracion } from '@/components/brosalb/valoracion/Valoracion';
 import { LegalPage } from '@/components/brosalb/LegalPage';
 
-const HOME_TITLE = 'Brosalb | Inmobiliaria, reformas y servicios digitales';
+const HOME_TITLE = 'Brosalb | Inteligencia artificial, redes sociales y webs';
 
 function useTitle(title: string) {
   useEffect(() => { document.title = title; }, [title]);
@@ -27,7 +24,7 @@ function Home() {
     const id = window.location.hash.slice(1);
     if (id) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
   }, []);
-  return <><Header /><main><Hero /><Digital /><Proyectos /><Vender /><Inmobiliaria /><Contacto /></main><Footer /><Valoracion /></>;
+  return <><Header /><main><Hero /><Digital /><Proyectos /><Contacto /></main><Footer /></>;
 }
 
 function AvisoLegal() { useTitle('Aviso legal | Brosalb'); return <LegalPage />; }

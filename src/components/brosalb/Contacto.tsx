@@ -8,7 +8,7 @@ const CONTACT = { phoneDisplay: '637 94 61 34', phoneTel: '+34637946134', whatsa
 // Clave pública de Web3Forms (la misma que plenaria.es). Es segura en el navegador: solo sirve para enviar al email asociado.
 const WEB3FORMS_ACCESS_KEY = 'bd91d6ef-0b84-48be-aeee-0c988262a58d';
 // Etiqueta visible distinta del valor interno.
-const serviceLabels: Partial<Record<string, string>> = { 'Web o aplicación': 'Web, tienda online o aplicación', Compraventa: 'Vender o comprar una vivienda' };
+const serviceLabels: Partial<Record<string, string>> = { 'Web o aplicación': 'Web, tienda online o aplicación' };
 
 export function Contacto() {
   const [pending, setPending] = useState(false);
@@ -95,7 +95,7 @@ export function Contacto() {
                 </select>
               </label>
             </div>
-            <label><span className="field-label">Mensaje <b aria-hidden="true">*</b></span><textarea name="mensaje" required maxLength={3000} placeholder="Cuéntanos un poco sobre tu vivienda o tu proyecto…" rows={5} /></label>
+            <label><span className="field-label">Mensaje <b aria-hidden="true">*</b></span><textarea name="mensaje" required maxLength={3000} placeholder="Cuéntanos un poco sobre tu negocio y lo que necesitas…" rows={5} /></label>
             <div className="honeypot" aria-hidden="true"><label>Deja este campo vacío<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
             <p className="privacy-note">Al enviar, aceptas que tratemos tus datos para responder a tu consulta. Consulta la <Link to="/politica-de-privacidad">Política de privacidad</Link>.</p>
             {error && <p role="alert" className="form-error">{error}</p>}
