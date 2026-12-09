@@ -11,9 +11,9 @@ const HOME = import.meta.env.BASE_URL;
 // Fotos de portada: si subes public/hero-reformas.jpg o public/hero-ia.jpg se usan solas.
 // Mientras no existan, se muestra la imagen de respaldo (fallback) o, si no hay, el fondo marrón.
 const slides: { tab: string; caption: string; image: string; fallback: string | null }[] = [
+  { tab: 'IA, redes y webs', caption: 'Agentes de IA, contenido y webs para tu negocio', image: `${HOME}hero-ia.jpg`, fallback: null },
   { tab: 'Compra y alquiler', caption: 'Te compramos tu vivienda o la gestionamos por ti', image: living, fallback: null },
   { tab: 'Reformas', caption: 'Integrales y parciales, con un solo interlocutor', image: `${HOME}hero-reformas.jpg`, fallback: building },
-  { tab: 'IA, redes y webs', caption: 'Agentes de IA, contenido y webs para tu negocio', image: `${HOME}hero-ia.jpg`, fallback: null },
 ];
 
 function useReducedMotion() {
@@ -70,7 +70,19 @@ export function Hero() {
         <div className="hero-shade" aria-hidden="true" />
         <div className="hero-slides" onFocus={() => setFocused(true)} onBlur={() => setFocused(false)}>
           <div {...slideProps(0)}>
-            <h1 id="hero-title" className="hero-title">Tu casa. Tus opciones.</h1>
+            <h1 id="hero-title" className="hero-title">IA, redes y webs para tu negocio.</h1>
+            <p className="hero-text">
+              Agentes de IA que atienden a tus clientes,{' '}
+              <br />
+              contenido para redes y webs y tiendas online que venden.
+            </p>
+            <div className="hero-actions">
+              <a className="btn btn-primary" href={`${HOME}#digital`}>Ver servicios digitales</a>
+              <a className="btn btn-secondary" href={`${HOME}#proyectos`}>Ver proyectos</a>
+            </div>
+          </div>
+          <div {...slideProps(1)}>
+            <p className="hero-title">Tu casa. Tus opciones.</p>
             <p className="hero-text">
               Escribe la dirección y te decimos cuánto vale tu vivienda.{' '}
               <br />
@@ -83,7 +95,7 @@ export function Hero() {
             </form>
             <p className="hero-micro">Gratis y sin compromiso <span aria-hidden="true">│</span> Tus datos solo se usan para responderte</p>
           </div>
-          <div {...slideProps(1)}>
+          <div {...slideProps(2)}>
             <p className="hero-title">Reformas que suman valor.</p>
             <p className="hero-text">
               Reformamos viviendas, locales y edificios.{' '}
@@ -93,18 +105,6 @@ export function Hero() {
             <div className="hero-actions">
               <button type="button" className="btn btn-primary" onClick={() => prefillContact('Reforma', 'Me gustaría pedir presupuesto para una reforma.')}>Pide presupuesto</button>
               <a className="btn btn-secondary" href={`${HOME}#inmobiliaria`}>Ver antes y después</a>
-            </div>
-          </div>
-          <div {...slideProps(2)}>
-            <p className="hero-title">IA, redes y webs para tu negocio.</p>
-            <p className="hero-text">
-              Agentes de IA que atienden a tus clientes,{' '}
-              <br />
-              contenido para redes y webs y tiendas online que venden.
-            </p>
-            <div className="hero-actions">
-              <a className="btn btn-primary" href={`${HOME}#digital`}>Ver servicios digitales</a>
-              <a className="btn btn-secondary" href={`${HOME}#proyectos`}>Ver proyectos</a>
             </div>
           </div>
         </div>
