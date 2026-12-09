@@ -22,6 +22,11 @@ export function prefillContact(servicio: string, mensaje: string) {
 
 export function requestValuation(address: string) {
   const clean = address.trim();
+  // Si la página tiene la valoración online (portada), se abre; si no, se usa el formulario de contacto.
+  if (window.__brosalbValoracion) {
+    window.dispatchEvent(new CustomEvent('brosalb:valoracion', { detail: clean }));
+    return;
+  }
   prefillContact(
     'Compraventa',
     clean

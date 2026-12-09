@@ -2,14 +2,14 @@ import { Header } from './Header';
 import { Footer } from './Footer';
 
 const EMAIL = 'brosalgroup@gmail.com';
-const UPDATED = '14 de noviembre de 2026';
+const UPDATED = '9 de diciembre de 2026';
 
 function Privacy() {
   return <>
     <h2>Responsable</h2>
     <p>BROSALB, S.L., CIF B83435107, Av. Séptima 56, 28022 Madrid. Contacto: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
     <h2>Qué datos tratamos y para qué</h2>
-    <p>Los que nos envías desde el formulario de contacto (nombre, email, teléfono si lo indicas, el servicio que te interesa y tu mensaje), solo para responder a tu consulta y, si nos lo pides, preparar una propuesta. No los usamos para enviarte publicidad sin tu permiso.</p>
+    <p>Los que nos envías desde el formulario de contacto (nombre, email, teléfono si lo indicas, el servicio que te interesa y tu mensaje), solo para responder a tu consulta y, si nos lo pides, preparar una propuesta. Si usas la valoración online, también los datos de la vivienda que indicas (dirección, código postal, superficie y características): el cálculo se hace en tu navegador y solo nos llegan si pides una valoración precisa. No los usamos para enviarte publicidad sin tu permiso.</p>
     <h2>Base legal</h2>
     <p>Tu consentimiento al enviarnos la consulta y, si después contratas, la ejecución de ese contrato.</p>
     <h2>Cuánto tiempo los guardamos</h2>
@@ -19,6 +19,7 @@ function Privacy() {
     <ul>
       <li><strong>GitHub</strong> (GitHub Pages), que aloja esta web y recibe la dirección IP de tu navegador al visitarla.</li>
       <li><strong>Web3Forms</strong>, que recibe tu consulta, nos la reenvía por correo y guarda una copia.</li>
+      <li><strong>OpenStreetMap (Nominatim)</strong>, que recibe la dirección que escribes en la valoración online y la dirección IP de tu navegador, para localizar el código postal y el municipio.</li>
       <li><strong>Google</strong>, que gestiona nuestro correo y desde donde se carga la tipografía (Google Fonts), que recibe la dirección IP de tu navegador.</li>
       <li>Las imágenes de la sección de proyectos se cargan desde las webs de esos proyectos, que también reciben la dirección IP de tu navegador.</li>
       <li>Si alguno de estos proveedores trata datos fuera de la Unión Europea, la transferencia se ampara en las garantías que ofrece el proveedor.</li>

@@ -7,6 +7,7 @@ import { Digital } from '@/components/brosalb/Digital';
 import { Proyectos } from '@/components/brosalb/Proyectos';
 import { Contacto } from '@/components/brosalb/Contacto';
 import { Footer } from '@/components/brosalb/Footer';
+import { Valoracion } from '@/components/brosalb/valoracion/Valoracion';
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -24,6 +25,6 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <><Header /><main><Hero /><Vender /><Inmobiliaria /><Digital /><Proyectos /><Contacto /></main><Footer /></>
+    <><Header /><main><Hero /><Vender /><Inmobiliaria /><Digital /><Proyectos /><Contacto /></main><Footer /><Valoracion /></>
   );
 }
