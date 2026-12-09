@@ -330,7 +330,6 @@ img { display: block; max-width: 100%; }
 .carousel { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
 .carousel::-webkit-scrollbar { display: none; }
 .project-card { flex: 0 0 340px; display: flex; flex-direction: column; scroll-snap-align: start; color: inherit; }
-.project-card:first-child { flex-basis: 560px; }
 .project-media { position: relative; height: 400px; overflow: hidden; border-radius: 20px; background: var(--warm-3); }
 .project-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
 a.project-card:hover .project-media img { transform: scale(1.03); }
@@ -437,7 +436,6 @@ a.project-card:hover .project-type { color: var(--blue); }
   .band { margin: 0 8px; border-radius: 20px; }
   .digital-card { padding: 22px; }
   .project-card { flex-basis: 280px; }
-  .project-card:first-child { flex-basis: 300px; }
   .project-media { height: 320px; }
   .project-text { font-size: 16px; line-height: 22px; }
   .contact-card { padding: 20px; }
