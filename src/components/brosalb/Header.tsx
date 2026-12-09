@@ -5,10 +5,10 @@ import { requestValuation } from '@/lib/prefill-contact';
 // Raíz de la web ('/' en Lovable y con dominio propio; subcarpeta en la dirección provisional de GitHub Pages).
 const HOME = import.meta.env.BASE_URL;
 const links = [
-  { label: 'Vender', id: 'vender' },
-  { label: 'Inmobiliaria y reformas', id: 'inmobiliaria' },
   { label: 'Digital', id: 'digital' },
   { label: 'Proyectos', id: 'proyectos' },
+  { label: 'Vender', id: 'vender' },
+  { label: 'Inmobiliaria y reformas', id: 'inmobiliaria' },
 ];
 
 export function Header() {

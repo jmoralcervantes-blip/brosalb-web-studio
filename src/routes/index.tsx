@@ -25,6 +25,6 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <><Header /><main><Hero /><Vender /><Inmobiliaria /><Digital /><Proyectos /><Contacto /></main><Footer /><Valoracion /></>
+    <><Header /><main><Hero /><Digital /><Proyectos /><Vender /><Inmobiliaria /><Contacto /></main><Footer /><Valoracion /></>
   );
 }

@@ -27,7 +27,7 @@ function Home() {
     const id = window.location.hash.slice(1);
     if (id) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
   }, []);
-  return <><Header /><main><Hero /><Vender /><Inmobiliaria /><Digital /><Proyectos /><Contacto /></main><Footer /><Valoracion /></>;
+  return <><Header /><main><Hero /><Digital /><Proyectos /><Vender /><Inmobiliaria /><Contacto /></main><Footer /><Valoracion /></>;
 }
 
 function AvisoLegal() { useTitle('Aviso legal | Brosalb'); return <LegalPage />; }
