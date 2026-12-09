@@ -11,7 +11,7 @@ const projects: { name: string; type: string; text: string; url: string; image: 
   { name: 'Plenaria', type: 'Plataforma web', text: 'Plataforma para gestionar congresos: inscripciones, programa, acreditación con QR, facturación y diplomas.', url: 'https://plenaria.es', image: `${HOME}proyecto-plenaria.jpg`, fallback: 'https://plenaria.es/og.png', provisional: false },
   { name: 'Apartamentos Turísticos Albacete', type: 'Alquiler', text: 'Apartamentos turísticos en el centro de Albacete con reserva directa.', url: 'https://apartamentosturisticosalbacete.com', image: 'https://images.squarespace-cdn.com/content/v1/676d8cb3b5df674bf5981fc1/b096bbae-a7f9-4c02-bd17-8b6cc9e874f5/IMG_1174.jpeg?format=1000w', provisional: false },
   { name: 'Altaya Homes', type: 'Redes sociales', text: 'Contenido y gestión de redes para una empresa de reformas integrales.', url: 'https://www.altayahomes.com', image: after, provisional: true },
-  { name: 'Clínica del Pie Elena Carrascosa', type: 'Web corporativa', text: 'Web para una clínica de podología en Albacete.', url: '', image: building, provisional: true },
+  { name: 'Clínica del Pie Elena Carrascosa', type: 'Web corporativa', text: 'Web para una clínica de podología en Albacete.', url: '', image: `${HOME}proyecto-clinica.jpg`, fallback: building, provisional: false },
   // Imagen: sube public/proyecto-globol.jpg. Mientras no exista se muestra el nombre sobre fondo liso.
   { name: 'Globol', type: 'Trayectoria del fundador', text: 'Jorge, fundador de Brosalb, lanzó en España Globol, un marketplace de actividades turísticas. Proyecto anterior a Brosalb, ya no activo.', url: '', image: `${HOME}proyecto-globol.jpg`, provisional: false },
 ];
@@ -56,7 +56,7 @@ export function Proyectos() {
             <>
               <div className="project-media">
                 <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', fontSize: 32, fontWeight: 500, letterSpacing: '-0.04em', color: 'var(--brown-dark)' }}>{p.name}</span>
-                <img src={p.image} alt={p.provisional ? `${p.name} (imagen provisional)` : p.name} width={1024} height={1024} loading="lazy" style={{ position: 'relative' }} onError={e => { const img = e.currentTarget; if (p.fallback && img.src !== p.fallback) img.src = p.fallback; else img.style.display = 'none'; }} />
+                <img src={p.image} alt={p.provisional ? `${p.name} (imagen provisional)` : p.name} width={1024} height={1024} loading="lazy" style={{ position: 'relative' }} onError={e => { const img = e.currentTarget; if (p.fallback && !img.dataset.fallback) { img.dataset.fallback = '1'; img.src = p.fallback; } else img.style.display = 'none'; }} />
                 <span className="glass">{p.type}</span>
                 {p.provisional && <span className="glass glass-bottom">Imagen provisional</span>}
               </div>
